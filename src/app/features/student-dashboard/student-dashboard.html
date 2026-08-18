@@ -1,0 +1,18 @@
+@if (coursesResource.value(); as courses) {
+
+@for (course of courses; track course.id) {
+
+```
+<app-course-card
+  [course]="course"
+  (enroll)="handleEnroll($event)">
+</app-course-card>
+```
+
+}
+
+} @else {
+
+  <p>Loading courses...</p>
+
+}

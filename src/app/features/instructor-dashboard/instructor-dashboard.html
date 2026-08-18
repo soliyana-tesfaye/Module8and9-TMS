@@ -1,0 +1,35 @@
+<h1>Instructor Command Center</h1>
+
+<div>
+  <strong>{{ store.entities().length }}</strong>
+  Total Enrollments
+</div>
+
+<div>
+  <strong>{{ store.pendingCount() }}</strong>
+  Pending Approval
+</div>
+
+@defer (on viewport; prefetch on idle(500)) {
+
+<tms-analytics-chart [data]="store.entities()" />
+
+} @placeholder {
+
+  <div class="chart-placeholder">
+    Scroll down to view analytics...
+  </div>
+
+} @loading (minimum 500ms) {
+
+  <div class="chart-loading">
+    Downloading chart engine...
+  </div>
+
+} @error {
+
+  <div class="chart-error">
+    Failed to load chart. Check your connection.
+  </div>
+
+}

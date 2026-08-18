@@ -1,0 +1,32 @@
+<h2>Enrollment Summary</h2>
+
+<div class="summary-card">
+
+  <p>
+    Pending Enrollments:
+    <strong>
+      {{ store.pendingCount() }}
+    </strong>
+  </p>
+
+</div>
+
+
+@defer (on viewport) {
+
+
+}
+@placeholder {
+
+  <p>
+    Analytics chart will load when visible...
+  </p>
+
+}
+@loading {
+
+  <p>
+    Loading analytics...
+  </p>
+
+}

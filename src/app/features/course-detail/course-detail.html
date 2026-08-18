@@ -1,0 +1,32 @@
+<h1>Course Details</h1>
+
+@if (courseResource.value(); as course) {
+
+  <div class="course-detail">
+
+    <h2>{{ course.title }}</h2>
+
+    <p>
+      Instructor: {{ course.instructor }}
+    </p>
+
+    <p>
+      Credits: {{ course.credits }}
+    </p>
+
+    <p>
+      {{ course.description }}
+    </p>
+
+    <button (click)="enroll(course.id)">
+      Enroll
+    </button>
+
+  </div>
+
+}
+@else {
+
+  <p>Loading course details...</p>
+
+}

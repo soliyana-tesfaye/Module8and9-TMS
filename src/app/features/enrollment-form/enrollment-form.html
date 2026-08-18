@@ -1,0 +1,45 @@
+<h2>
+  Course Enrollment
+</h2>
+
+
+<label>
+  Student ID
+</label>
+
+<input
+  type="number"
+  [(ngModel)]="studentId">
+
+
+<br><br>
+
+
+<label>
+  Course Code
+</label>
+
+<input
+  type="text"
+  [(ngModel)]="courseCode"
+  placeholder="CS101">
+
+
+<br><br>
+
+
+<button
+(click)="submit()">
+
+Enroll
+
+</button>
+
+
+@if(message){
+
+<p>
+{{message}}
+</p>
+
+}
